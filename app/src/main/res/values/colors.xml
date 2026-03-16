@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <resources>
+        <color name="primaryColor">#FF7043</color> <!-- naranja -->
+        <color name="primaryDarkColor">#D84315</color>
+        <color name="accentColor">#FFCC80</color> <!-- beige -->
+        <color name="backgroundColor">#FFF3E0</color> <!-- fondo claro -->
+        <color name="textColor">#212121</color>
+    </resources>
